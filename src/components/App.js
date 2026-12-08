@@ -1,7 +1,7 @@
 
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import "./../styles/App.css";
+import './../styles/App.css';
 
 const App = () => {
   const count = useSelector((state) => state.count);
@@ -9,6 +9,7 @@ const App = () => {
 
   return (
     <div>
+      {/* Do not remove the main div */}
       <h1>{count}</h1>
 
       <button onClick={() => dispatch({ type: "INCREMENT" })}>
